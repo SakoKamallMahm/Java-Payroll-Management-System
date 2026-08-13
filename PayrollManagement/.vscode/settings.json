@@ -1,0 +1,31 @@
+{
+    "java.project.sourcePaths": [
+        "src"
+    ],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib\\commons-compress-1.21.jar",
+        "lib\\curvesapi-1.07.jar",
+        "c:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\PayrollManagement\\lib\\javafx-swt.jar",
+        "c:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\PayrollManagement\\lib\\pdfbox-app-3.0.5.jar",
+        "c:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\PayrollManagement\\lib\\poi-examples-5.2.3.jar",
+        "c:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\PayrollManagement\\lib\\xmlbeans-5.1.1.jar",
+        "c:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\PayrollManagement\\lib\\poi-ooxml-5.2.3.jar",
+        "c:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\PayrollManagement\\lib\\javafx.controls.jar",
+        "c:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\PayrollManagement\\lib\\sqlite-jdbc-3.50.1.0.jar",
+        "c:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\PayrollManagement\\lib\\poi-scratchpad-5.2.3.jar",
+        "c:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\PayrollManagement\\lib\\poi-javadoc-5.2.3.jar",
+        "c:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\PayrollManagement\\lib\\javafx.fxml.jar",
+        "c:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\PayrollManagement\\lib\\poi-5.2.3.jar",
+        "c:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\PayrollManagement\\lib\\poi-ooxml-full-5.2.3.jar",
+        "c:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\PayrollManagement\\lib\\log4j-api-2.25.0.jar",
+        "c:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\PayrollManagement\\lib\\javafx.swing.jar",
+        "c:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\PayrollManagement\\lib\\commons-collections4-4.4.jar",
+        "c:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\PayrollManagement\\lib\\poi-excelant-5.2.3.jar",
+        "c:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\PayrollManagement\\lib\\javafx.base.jar",
+        "c:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\PayrollManagement\\lib\\javafx.media.jar",
+        "c:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\PayrollManagement\\lib\\javafx.web.jar",
+        "c:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\PayrollManagement\\lib\\javafx.graphics.jar",
+        "c:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\PayrollManagement\\lib\\log4j-core-2.25.0.jar"
+    ]
+}

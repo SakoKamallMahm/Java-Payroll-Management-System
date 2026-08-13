@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<HBox alignment="CENTER_LEFT" prefHeight="80.0" prefWidth="2700.0" spacing="20.0" style="-fx-background-color: #E8E8E8;" xmlns="http://javafx.com/javafx/21.0.8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.EmployeesController">
+   <children>
+      <Label fx:id="empID" prefHeight="75.0" prefWidth="100.0" text="ID">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="empNameENG" prefHeight="78.0" prefWidth="150.0" text="Employee Name" wrapText="true">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="empDepartment" prefHeight="78.0" prefWidth="150.0" text="Department">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="empJobTitle" prefHeight="78.0" prefWidth="150.0" text="Job Title" wrapText="true">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="empNationality" prefHeight="94.0" prefWidth="100.0" text="Nationality">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="empAbsenceDays" prefHeight="83.0" prefWidth="100.0" text="Absence Days" wrapText="true">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="empBasicSalary" prefHeight="90.0" prefWidth="150.0" text="Basic Salary" wrapText="true">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="empAllowance" prefHeight="89.0" prefWidth="150.0" text="Allowance">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="empAbsencePenalty" prefHeight="85.0" prefWidth="150.0" text="Absence Penalty" wrapText="true">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="empInsurance" prefHeight="86.0" prefWidth="150.0" text="Insurance">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="empIncomeTax" prefHeight="166.0" prefWidth="150.0" text="Income Tax" wrapText="true">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="empGrossSalary" prefHeight="86.0" prefWidth="150.0" text="Gross Salary" wrapText="true">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="empTotalDeduction" prefHeight="83.0" prefWidth="150.0" text="Total Deduction" wrapText="true">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="empTotalSalary" prefHeight="92.0" prefWidth="150.0" text="Total Salary" wrapText="true">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="empNetIncome" prefHeight="81.0" prefWidth="150.0" text="Net Income" wrapText="true">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="empPayrollCurrency" prefHeight="91.0" prefWidth="150.0" text="Payroll Currency">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="empPayrollMonth" prefHeight="79.0" prefWidth="100.0" text="Payroll Month" wrapText="true">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+   </children>
+</HBox>

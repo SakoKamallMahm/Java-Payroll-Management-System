@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<HBox fx:id="rowContainer" alignment="CENTER_LEFT" prefHeight="80.0" prefWidth="1270.0" spacing="20.0" style="-fx-background-color: #E8E8E8;" xmlns="http://javafx.com/javafx/21.0.8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.AuditLogsController">
+   <children>
+      <Label fx:id="username" prefHeight="75.0" prefWidth="100.0" text="Username">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="action" prefHeight="78.0" prefWidth="150.0" text="Action" wrapText="true">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="tableName" prefHeight="78.0" prefWidth="150.0" text="Table Name">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="rowId" prefHeight="78.0" prefWidth="150.0" text="Row ID" wrapText="true">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="field" prefHeight="94.0" prefWidth="100.0" text="Field">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="oldValue" prefHeight="90.0" prefWidth="150.0" text="Old Value" wrapText="true">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="newValue" prefHeight="89.0" prefWidth="150.0" text="New Value">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="timestamp" prefHeight="89.0" prefWidth="150.0" text="Time Stamp">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+   </children>
+</HBox>

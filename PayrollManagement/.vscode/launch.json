@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "MainApp",
+      "request": "launch",
+      "mainClass": "view.MainApp",
+      "projectName": "PayrollManagement"
+    },
+    {
+      "type": "java",
+      "name": "Manager",
+      "request": "launch",
+      "mainClass": "logic.Manager",
+      "projectName": "PayrollManagement_c0438a75"
+    },
+    {
+      "type": "java",
+      "name": "Launch JavaFX App",
+      "request": "launch",
+      "mainClass": "view.MainApp",
+      "vmArgs": "--module-path \"C:\\Users\\PHANTOM\\OneDrive\\Desktop\\Files\\practices\\PayrollManagement\\Library\\JavFX\\javafx-sdk-21.0.8\\lib\" --add-modules javafx.controls,javafx.fxml",
+      "projectName": "PayrollManagement_c0438a75"
+    }
+  ]
+}
