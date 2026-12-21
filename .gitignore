@@ -1,1 +1,11 @@
 WholeDiagram.pdf
+
+# SQLite databases are created on first launch; keep real data out of git
+*.db
+*.db-journal
+
+# Compiled output (anchored so Library/JavFX/.../bin is not ignored)
+/PayrollManagement/bin/
+
+# Packaged app: published on the GitHub Releases page, not in git
+/PayrollManagement/PayrollManagement.jar
