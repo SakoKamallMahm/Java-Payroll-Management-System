@@ -10,6 +10,13 @@
     },
     {
       "type": "java",
+      "name": "Load sample data",
+      "request": "launch",
+      "mainClass": "logic.SampleData",
+      "projectName": "PayrollManagement"
+    },
+    {
+      "type": "java",
       "name": "Manager",
       "request": "launch",
       "mainClass": "logic.Manager",

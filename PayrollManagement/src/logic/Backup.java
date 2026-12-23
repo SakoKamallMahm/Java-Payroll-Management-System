@@ -12,8 +12,8 @@ public class Backup {
         try {
             System.out.println("Initializing");
             Files.copy(
-                Paths.get("src/resources/Database/payroll.db"),
-                Paths.get("src/resources/Backup/payroll-backup.db"),
+                Paths.get(DatabaseConnection.DB_PATH),
+                Paths.get(DatabaseConnection.BACKUP_PATH),
                 StandardCopyOption.REPLACE_EXISTING
             );
             System.out.println("Backup complete!");
